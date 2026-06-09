@@ -1,0 +1,58 @@
+{
+  "total_samples": 124,
+  "by_noise_type": {
+    "deletion": 30,
+    "homophone": 30,
+    "mixed": 30,
+    "random_char": 30,
+    "visual": 4
+  },
+  "by_domain": {
+    "art_class": 17,
+    "classroom_instruction": 21,
+    "music_class": 26,
+    "reading_class": 23,
+    "school_life": 20,
+    "science_class": 17
+  },
+  "per_noise_type_stats": {
+    "deletion": {
+      "count": 30,
+      "avg_actual_cr": 0.1093,
+      "min_actual_cr": 0.0625,
+      "max_actual_cr": 0.1875
+    },
+    "homophone": {
+      "count": 30,
+      "avg_actual_cr": 0.0815,
+      "min_actual_cr": 0.0714,
+      "max_actual_cr": 0.1
+    },
+    "mixed": {
+      "count": 30,
+      "avg_actual_cr": 0.1237,
+      "min_actual_cr": 0.0667,
+      "max_actual_cr": 0.2
+    },
+    "random_char": {
+      "count": 30,
+      "avg_actual_cr": 0.1252,
+      "min_actual_cr": 0.0714,
+      "max_actual_cr": 0.2
+    },
+    "visual": {
+      "count": 4,
+      "avg_actual_cr": 0.0795,
+      "min_actual_cr": 0.0667,
+      "max_actual_cr": 0.0909
+    }
+  },
+  "missing_human_fields": 124,
+  "duplicate_noisy_count": 4,
+  "duplicate_original_count": 27,
+  "recommendations": [
+    "Low sample count for visual: 4 (need >= 20).",
+    "Duplicate noisy samples detected: 4 groups.",
+    "Annotation not started yet."
+  ]
+}

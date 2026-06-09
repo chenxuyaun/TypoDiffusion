@@ -1,0 +1,477 @@
+{
+  "num_sentences": 20,
+  "noise_types": {
+    "homophone": {
+      "noise_type": "homophone",
+      "num_sentences": 20,
+      "total_chars": 243,
+      "eligible_chars": 128,
+      "coverage": 0.5267,
+      "top_eligible_chars": [
+        {
+          "char": "课",
+          "count": 11
+        },
+        {
+          "char": "上",
+          "count": 10
+        },
+        {
+          "char": "了",
+          "count": 10
+        },
+        {
+          "char": "学",
+          "count": 7
+        },
+        {
+          "char": "画",
+          "count": 6
+        },
+        {
+          "char": "在",
+          "count": 5
+        },
+        {
+          "char": "师",
+          "count": 5
+        },
+        {
+          "char": "乐",
+          "count": 4
+        },
+        {
+          "char": "的",
+          "count": 4
+        },
+        {
+          "char": "天",
+          "count": 3
+        },
+        {
+          "char": "音",
+          "count": 3
+        },
+        {
+          "char": "和",
+          "count": 3
+        },
+        {
+          "char": "小",
+          "count": 3
+        },
+        {
+          "char": "唱",
+          "count": 3
+        },
+        {
+          "char": "歌",
+          "count": 3
+        }
+      ],
+      "missing_common_chars": [
+        {
+          "char": "我",
+          "count": 14
+        },
+        {
+          "char": "们",
+          "count": 11
+        },
+        {
+          "char": "一",
+          "count": 8
+        },
+        {
+          "char": "老",
+          "count": 5
+        },
+        {
+          "char": "同",
+          "count": 3
+        },
+        {
+          "char": "美",
+          "count": 3
+        },
+        {
+          "char": "今",
+          "count": 2
+        },
+        {
+          "char": "教",
+          "count": 2
+        },
+        {
+          "char": "操",
+          "count": 2
+        },
+        {
+          "char": "场",
+          "count": 2
+        },
+        {
+          "char": "起",
+          "count": 2
+        },
+        {
+          "char": "术",
+          "count": 2
+        },
+        {
+          "char": "要",
+          "count": 2
+        },
+        {
+          "char": "太",
+          "count": 1
+        },
+        {
+          "char": "阳",
+          "count": 1
+        }
+      ]
+    },
+    "visual": {
+      "noise_type": "visual",
+      "num_sentences": 20,
+      "total_chars": 243,
+      "eligible_chars": 53,
+      "coverage": 0.2181,
+      "top_eligible_chars": [
+        {
+          "char": "课",
+          "count": 11
+        },
+        {
+          "char": "画",
+          "count": 6
+        },
+        {
+          "char": "师",
+          "count": 5
+        },
+        {
+          "char": "天",
+          "count": 3
+        },
+        {
+          "char": "音",
+          "count": 3
+        },
+        {
+          "char": "小",
+          "count": 3
+        },
+        {
+          "char": "唱",
+          "count": 3
+        },
+        {
+          "char": "今",
+          "count": 2
+        },
+        {
+          "char": "太",
+          "count": 1
+        },
+        {
+          "char": "明",
+          "count": 1
+        },
+        {
+          "char": "只",
+          "count": 1
+        },
+        {
+          "char": "鸟",
+          "count": 1
+        },
+        {
+          "char": "口",
+          "count": 1
+        },
+        {
+          "char": "色",
+          "count": 1
+        },
+        {
+          "char": "笔",
+          "count": 1
+        }
+      ],
+      "missing_common_chars": [
+        {
+          "char": "我",
+          "count": 14
+        },
+        {
+          "char": "们",
+          "count": 11
+        },
+        {
+          "char": "上",
+          "count": 10
+        },
+        {
+          "char": "了",
+          "count": 10
+        },
+        {
+          "char": "一",
+          "count": 8
+        },
+        {
+          "char": "学",
+          "count": 7
+        },
+        {
+          "char": "在",
+          "count": 5
+        },
+        {
+          "char": "老",
+          "count": 5
+        },
+        {
+          "char": "乐",
+          "count": 4
+        },
+        {
+          "char": "的",
+          "count": 4
+        },
+        {
+          "char": "和",
+          "count": 3
+        },
+        {
+          "char": "同",
+          "count": 3
+        },
+        {
+          "char": "歌",
+          "count": 3
+        },
+        {
+          "char": "美",
+          "count": 3
+        },
+        {
+          "char": "习",
+          "count": 2
+        }
+      ]
+    },
+    "random_char": {
+      "noise_type": "random_char",
+      "num_sentences": 20,
+      "total_chars": 243,
+      "eligible_chars": 243,
+      "coverage": 1.0,
+      "top_eligible_chars": [
+        {
+          "char": "我",
+          "count": 14
+        },
+        {
+          "char": "们",
+          "count": 11
+        },
+        {
+          "char": "课",
+          "count": 11
+        },
+        {
+          "char": "上",
+          "count": 10
+        },
+        {
+          "char": "了",
+          "count": 10
+        },
+        {
+          "char": "一",
+          "count": 8
+        },
+        {
+          "char": "学",
+          "count": 7
+        },
+        {
+          "char": "画",
+          "count": 6
+        },
+        {
+          "char": "在",
+          "count": 5
+        },
+        {
+          "char": "老",
+          "count": 5
+        },
+        {
+          "char": "师",
+          "count": 5
+        },
+        {
+          "char": "乐",
+          "count": 4
+        },
+        {
+          "char": "的",
+          "count": 4
+        },
+        {
+          "char": "天",
+          "count": 3
+        },
+        {
+          "char": "音",
+          "count": 3
+        }
+      ],
+      "missing_common_chars": []
+    },
+    "deletion": {
+      "noise_type": "deletion",
+      "num_sentences": 20,
+      "total_chars": 243,
+      "eligible_chars": 243,
+      "coverage": 1.0,
+      "top_eligible_chars": [
+        {
+          "char": "我",
+          "count": 14
+        },
+        {
+          "char": "们",
+          "count": 11
+        },
+        {
+          "char": "课",
+          "count": 11
+        },
+        {
+          "char": "上",
+          "count": 10
+        },
+        {
+          "char": "了",
+          "count": 10
+        },
+        {
+          "char": "一",
+          "count": 8
+        },
+        {
+          "char": "学",
+          "count": 7
+        },
+        {
+          "char": "画",
+          "count": 6
+        },
+        {
+          "char": "在",
+          "count": 5
+        },
+        {
+          "char": "老",
+          "count": 5
+        },
+        {
+          "char": "师",
+          "count": 5
+        },
+        {
+          "char": "乐",
+          "count": 4
+        },
+        {
+          "char": "的",
+          "count": 4
+        },
+        {
+          "char": "天",
+          "count": 3
+        },
+        {
+          "char": "音",
+          "count": 3
+        }
+      ],
+      "missing_common_chars": []
+    },
+    "shuffle": {
+      "noise_type": "shuffle",
+      "num_sentences": 20,
+      "total_chars": 243,
+      "eligible_chars": 243,
+      "coverage": 1.0,
+      "top_eligible_chars": [
+        {
+          "char": "我",
+          "count": 14
+        },
+        {
+          "char": "们",
+          "count": 11
+        },
+        {
+          "char": "课",
+          "count": 11
+        },
+        {
+          "char": "上",
+          "count": 10
+        },
+        {
+          "char": "了",
+          "count": 10
+        },
+        {
+          "char": "一",
+          "count": 8
+        },
+        {
+          "char": "学",
+          "count": 7
+        },
+        {
+          "char": "画",
+          "count": 6
+        },
+        {
+          "char": "在",
+          "count": 5
+        },
+        {
+          "char": "老",
+          "count": 5
+        },
+        {
+          "char": "师",
+          "count": 5
+        },
+        {
+          "char": "乐",
+          "count": 4
+        },
+        {
+          "char": "的",
+          "count": 4
+        },
+        {
+          "char": "天",
+          "count": 3
+        },
+        {
+          "char": "音",
+          "count": 3
+        }
+      ],
+      "missing_common_chars": []
+    }
+  }
+}

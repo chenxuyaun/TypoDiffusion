@@ -1,0 +1,56 @@
+{
+  "total_samples": 150,
+  "by_noise_type": {
+    "deletion": 30,
+    "homophone": 30,
+    "mixed": 30,
+    "random_char": 30,
+    "visual": 30
+  },
+  "by_domain": {
+    "art_class": 25,
+    "classroom_instruction": 26,
+    "music_class": 28,
+    "reading_class": 25,
+    "school_life": 19,
+    "science_class": 27
+  },
+  "per_noise_type_stats": {
+    "deletion": {
+      "count": 30,
+      "avg_actual_cr": 0.1045,
+      "min_actual_cr": 0.0625,
+      "max_actual_cr": 0.1818
+    },
+    "homophone": {
+      "count": 30,
+      "avg_actual_cr": 0.1424,
+      "min_actual_cr": 0.0714,
+      "max_actual_cr": 0.2
+    },
+    "mixed": {
+      "count": 30,
+      "avg_actual_cr": 0.131,
+      "min_actual_cr": 0.0588,
+      "max_actual_cr": 0.2
+    },
+    "random_char": {
+      "count": 30,
+      "avg_actual_cr": 0.1209,
+      "min_actual_cr": 0.0625,
+      "max_actual_cr": 0.2
+    },
+    "visual": {
+      "count": 30,
+      "avg_actual_cr": 0.1117,
+      "min_actual_cr": 0.0625,
+      "max_actual_cr": 0.2
+    }
+  },
+  "missing_human_fields": 150,
+  "duplicate_noisy_count": 0,
+  "duplicate_original_count": 32,
+  "recommendations": [
+    "Annotation not started yet."
+  ]
+}

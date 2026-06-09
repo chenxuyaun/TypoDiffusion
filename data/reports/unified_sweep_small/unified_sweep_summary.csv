@@ -1,0 +1,5 @@
+config_id,min_confidence,min_score_delta,max_rounds,replace_max_positions,insert_max_positions,score_max_positions,noise_type,num_items,exact_match_rate,avg_char_accuracy,avg_normalized_edit_distance,avg_num_edits,avg_num_replaces,avg_num_inserts,avg_num_scoring_calls_estimate
+cfg_00,0.2,0.0,1,5,3,5,deletion,5,0.0,0.4068,0.1342,0.8,0.0,0.8,2.4
+cfg_01,0.35,0.0,1,5,3,5,deletion,5,0.0,0.2848,0.1046,0.4,0.0,0.4,1.6
+cfg_02,0.2,0.05,1,5,3,5,deletion,5,0.0,0.2925,0.1057,0.4,0.0,0.4,2.4
+cfg_03,0.35,0.05,1,5,3,5,deletion,5,0.0,0.1848,0.0903,0.2,0.0,0.2,1.6

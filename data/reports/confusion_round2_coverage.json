@@ -1,0 +1,263 @@
+{
+  "num_sentences": 200,
+  "homophone": {
+    "total_non_punct_chars": 2444,
+    "covered_chars_count": 1692,
+    "coverage": 0.6923,
+    "top_covered_chars": [
+      {
+        "char": "的",
+        "count": 96
+      },
+      {
+        "char": "我",
+        "count": 74
+      },
+      {
+        "char": "们",
+        "count": 71
+      },
+      {
+        "char": "了",
+        "count": 65
+      },
+      {
+        "char": "学",
+        "count": 58
+      },
+      {
+        "char": "师",
+        "count": 43
+      },
+      {
+        "char": "老",
+        "count": 43
+      },
+      {
+        "char": "课",
+        "count": 42
+      },
+      {
+        "char": "上",
+        "count": 40
+      },
+      {
+        "char": "一",
+        "count": 37
+      },
+      {
+        "char": "要",
+        "count": 33
+      },
+      {
+        "char": "在",
+        "count": 32
+      },
+      {
+        "char": "画",
+        "count": 31
+      },
+      {
+        "char": "同",
+        "count": 29
+      },
+      {
+        "char": "小",
+        "count": 29
+      }
+    ],
+    "top_uncovered_chars": [
+      {
+        "char": "时",
+        "count": 16
+      },
+      {
+        "char": "今",
+        "count": 16
+      },
+      {
+        "char": "到",
+        "count": 15
+      },
+      {
+        "char": "候",
+        "count": 14
+      },
+      {
+        "char": "本",
+        "count": 12
+      },
+      {
+        "char": "个",
+        "count": 11
+      },
+      {
+        "char": "认",
+        "count": 10
+      },
+      {
+        "char": "教",
+        "count": 10
+      },
+      {
+        "char": "意",
+        "count": 10
+      },
+      {
+        "char": "颜",
+        "count": 9
+      },
+      {
+        "char": "美",
+        "count": 8
+      },
+      {
+        "char": "起",
+        "count": 8
+      },
+      {
+        "char": "以",
+        "count": 8
+      },
+      {
+        "char": "识",
+        "count": 8
+      },
+      {
+        "char": "可",
+        "count": 7
+      }
+    ],
+    "num_map_keys": 243
+  },
+  "visual": {
+    "total_non_punct_chars": 2444,
+    "covered_chars_count": 1011,
+    "coverage": 0.4137,
+    "top_covered_chars": [
+      {
+        "char": "师",
+        "count": 43
+      },
+      {
+        "char": "课",
+        "count": 42
+      },
+      {
+        "char": "在",
+        "count": 32
+      },
+      {
+        "char": "画",
+        "count": 31
+      },
+      {
+        "char": "小",
+        "count": 29
+      },
+      {
+        "char": "天",
+        "count": 29
+      },
+      {
+        "char": "读",
+        "count": 21
+      },
+      {
+        "char": "校",
+        "count": 21
+      },
+      {
+        "char": "大",
+        "count": 20
+      },
+      {
+        "char": "里",
+        "count": 19
+      },
+      {
+        "char": "请",
+        "count": 19
+      },
+      {
+        "char": "乐",
+        "count": 18
+      },
+      {
+        "char": "书",
+        "count": 18
+      },
+      {
+        "char": "音",
+        "count": 18
+      },
+      {
+        "char": "有",
+        "count": 17
+      }
+    ],
+    "top_uncovered_chars": [
+      {
+        "char": "的",
+        "count": 96
+      },
+      {
+        "char": "我",
+        "count": 74
+      },
+      {
+        "char": "们",
+        "count": 71
+      },
+      {
+        "char": "了",
+        "count": 65
+      },
+      {
+        "char": "学",
+        "count": 58
+      },
+      {
+        "char": "老",
+        "count": 43
+      },
+      {
+        "char": "上",
+        "count": 40
+      },
+      {
+        "char": "一",
+        "count": 37
+      },
+      {
+        "char": "要",
+        "count": 33
+      },
+      {
+        "char": "同",
+        "count": 29
+      },
+      {
+        "char": "做",
+        "count": 23
+      },
+      {
+        "char": "用",
+        "count": 20
+      },
+      {
+        "char": "好",
+        "count": 19
+      },
+      {
+        "char": "说",
+        "count": 13
+      },
+      {
+        "char": "习",
+        "count": 13
+      }
+    ],
+    "num_map_keys": 243
+  }
+}

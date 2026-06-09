@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/chinese_text_denoising_lab.egg-info/PKG-INFO
+src/chinese_text_denoising_lab.egg-info/SOURCES.txt
+src/chinese_text_denoising_lab.egg-info/dependency_links.txt
+src/chinese_text_denoising_lab.egg-info/requires.txt
+src/chinese_text_denoising_lab.egg-info/top_level.txt
+src/denoise_lab/__init__.py
+src/denoise_lab/cli.py
+src/denoise_lab/dataset.py
+src/denoise_lab/evaluate.py
+src/denoise_lab/noise.py
+tests/test_noise.py

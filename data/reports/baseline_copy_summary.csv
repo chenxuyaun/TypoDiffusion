@@ -1,0 +1,6 @@
+noise_type,num_items,exact_match_rate,avg_char_accuracy,avg_normalized_edit_distance,avg_human_readability,avg_human_recoverability,avg_semantic_ambiguity
+deletion,10,0.0,0.2155,0.1153,3.6,4.9,1.0
+homophone,10,0.0,0.9118,0.0882,3.8,4.9,1.0
+mixed,10,0.0,0.6461,0.1289,3.0,3.4,2.2
+random_char,10,0.0,0.8969,0.1031,2.8,2.9,2.6
+visual,8,0.0,0.927,0.073,4.0,4.5,1.0

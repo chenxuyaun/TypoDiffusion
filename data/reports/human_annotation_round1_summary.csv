@@ -1,0 +1,6 @@
+noise_type,num_items,avg_actual_corruption_rate,avg_human_readability,avg_human_recoverability,avg_semantic_ambiguity,num_unlabeled
+deletion,10,0.1153,3.8,4.5,1.5,0
+homophone,10,0.0964,3.8,4.3,1.5,0
+mixed,10,0.1244,3.1,3.4,2.2,0
+random_char,10,0.1268,2.7,3.1,2.7,0
+visual,8,0.0789,4.25,4.5,1.62,0
